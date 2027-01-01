@@ -71,6 +71,7 @@ def history():
         print("type:",val['type'])
         print("amount:",val['amount'])
         print("category:",val["category1"])
+print("this is the history of transaction")
 
 while True:
     show_manu()
